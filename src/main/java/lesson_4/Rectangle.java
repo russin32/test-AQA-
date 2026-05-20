@@ -1,16 +1,13 @@
 package lesson_4;
 
-public class Rectangle implements Figure {
+public class Rectangle extends BaseFigure {
     private double width;
     private double height;
-    private String fillColor;
-    private String borderColor;
 
     public Rectangle(double width, double height, String fillColor, String borderColor) {
+        super(fillColor, borderColor);
         this.width = width;
         this.height = height;
-        this.fillColor = fillColor;
-        this.borderColor = borderColor;
     }
 
     @Override
@@ -24,6 +21,6 @@ public class Rectangle implements Figure {
     }
 
     public void printInfo() {
-        printInfo("Прямоугольниик", fillColor, borderColor);
+        printInfo("Прямоугольниик");
     }
 }

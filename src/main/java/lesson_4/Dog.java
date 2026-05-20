@@ -1,4 +1,5 @@
 package lesson_4;
+
 public class Dog extends Animal {
     private static int dogCount = 0;
 

@@ -1,14 +1,11 @@
 package lesson_4;
 
-public class Circle implements  Figure {
+public class Circle extends BaseFigure {
     private double radius;
-    private String fillColor;
-    private String borderColor;
 
     public Circle(double radius, String fillColor, String borderColor) {
+        super(fillColor, borderColor);
         this.radius = radius;
-        this.fillColor = fillColor;
-        this.borderColor = borderColor;
     }
 
     @Override
@@ -22,6 +19,6 @@ public class Circle implements  Figure {
     }
 
     public void printInfo() {
-        printInfo("Круг", fillColor, borderColor);
+        printInfo("Круг");
     }
 }

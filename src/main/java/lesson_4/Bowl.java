@@ -1,6 +1,11 @@
 package lesson_4;
+
 public class Bowl {
     private int foodAmount;
+
+    public Bowl() {
+        this.foodAmount = 0;
+    }
 
     public Bowl(int foodAmount) {
         if (foodAmount >= 0) {
@@ -15,7 +20,7 @@ public class Bowl {
     }
 
     public void takeFood(int amount) {
-        if (amount <= foodAmount) {
+        if (amount <= foodAmount && amount > 0) {
             foodAmount -= amount;
         }
     }
